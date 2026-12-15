@@ -24,8 +24,10 @@ requirements:
     - cross-python_{{ target_platform }}  # [build_platform != target_platform]
     - cython                              # [build_platform != target_platform]
     - freetype                            # [build_platform != target_platform and linux]
+    - cmake
     - gnuconfig                           # [unix]
     - make                                # [unix]
+    - ninja
     - pkgconf                             # [not win]
     - sip                                 # [build_platform != target_platform]
     - {{ compiler('c') }}
@@ -46,7 +48,7 @@ requirements:
     - setuptools
     - sip
     - typing_extensions   # [py < 311]
-    - wxwidgets 3.3.4
+    - wxwidgets 3.4.0
     - xorg-xineramaproto  # [linux]
     - xorg-libxfixes      # [linux]
     - xorg-libxext        # [linux]
