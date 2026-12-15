@@ -1,4 +1,4 @@
-{% set version = "4.3.2" %}
+{% set version = "4.4.0" %}
 
 package:
   name: wxpython
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/w/wxPython/wxpython-{{ version }}.tar.gz
-  sha256: 5531baa9344488a15081a6b2eaeb67af047d12a814cf657c082360ccc37204fb
+  sha256: 0495b4b2cbcf575c3e623ad8953118521a8df7a4e277111055936a331b0a5983
   patches:
     - patches/0002-allow-cross-compilation.patch
     - patches/0003-Don-t-enable-debug-info-for-all-builds.patch
@@ -15,7 +15,7 @@ source:
 
 
 build:
-  number: 2
+  number: 0
   missing_dso_whitelist:   # [osx]
     - /System/Library/Frameworks/QTKit.framework/Versions/A/QTKit  # [osx]
 
