@@ -25,6 +25,7 @@ requirements:
     - cython                              # [build_platform != target_platform]
     - freetype                            # [build_platform != target_platform and linux]
     - cmake
+    - doxygen
     - gnuconfig                           # [unix]
     - make                                # [unix]
     - ninja

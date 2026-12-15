@@ -22,5 +22,5 @@ BUILD_FLAGS+=(--use_syswx)
 BUILD_FLAGS+=(--dump_waf_log)
 
 
-${PYTHON} build_wxpy.py etg sip             "${BUILD_FLAGS[@]}"
+${PYTHON} build_wxpy.py dox etg sip         "${BUILD_FLAGS[@]}"
 ${PYTHON} build_wxpy.py build_py install_py "${BUILD_FLAGS[@]}"
