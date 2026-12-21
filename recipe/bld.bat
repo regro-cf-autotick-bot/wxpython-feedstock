@@ -11,7 +11,12 @@ setlocal EnableDelayedExpansion
 xcopy /y /e /s  %PREFIX%\Library\lib\vc_x64_dll ext\wxWidgets\lib\vc140_x64_dll\
 if errorlevel 1 exit 1
 
+set "DOXYGEN=%BUILD_PREFIX%\Library\bin\doxygen.exe"
+
 "%PYTHON%" build_wxpy.py dox etg sip         --no_magic --use_syswx --prefix="%PREFIX%" --jobs="%CPU_COUNT%" --extra_make="-v" --verbose
+
+if errorlevel 1 exit 1
+
 "%PYTHON%" build_wxpy.py build_py install_py --no_magic --use_syswx --prefix="%PREFIX%" --jobs="%CPU_COUNT%" --extra_make="-v" --verbose
 
 if errorlevel 1 exit 1
