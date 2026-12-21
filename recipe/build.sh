@@ -1,5 +1,7 @@
 #!/bin/bash
 
+set -e
+
 declare -a BUILD_FLAGS
 
 if [[ $(uname) == Darwin ]]; then

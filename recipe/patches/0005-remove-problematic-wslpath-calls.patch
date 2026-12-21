@@ -1,14 +1,14 @@
-From ecf02d0bf534a55d7bae89daf2eb63960f41c1b4 Mon Sep 17 00:00:00 2001
+From 1f7a6c11bb7a1c6af9f03ab8563991352a3c39ee Mon Sep 17 00:00:00 2001
 From: Paul McCarthy <pauldmccarthy@gmail.com>
-Date: Mon, 21 Dec 2026 17:20:05 +1030
-Subject: [PATCH 5/6] Remove problematic wslpath calls
+Date: Tue, 22 Dec 2026 09:37:42 +1030
+Subject: [PATCH 5/6] remove-problematic-wslpath-calls
 
 ---
  build_wxpy.py | 8 --------
  1 file changed, 8 deletions(-)
 
 diff --git a/build_wxpy.py b/build_wxpy.py
-index 5fbbcc99..43716969 100755
+index 9ce6724c..a3266b47 100755
 --- a/build_wxpy.py
 +++ b/build_wxpy.py
 @@ -949,10 +949,6 @@ def dos2bashPath(path):
