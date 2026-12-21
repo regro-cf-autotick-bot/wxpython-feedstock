@@ -33,7 +33,6 @@ requirements:
     - ninja
     - pkgconf                             # [not win]
     - sip                                 # [build_platform != target_platform]
-    - waf
     - {{ compiler('c') }}
     - {{ compiler('cxx') }}
     - {{ stdlib("c") }}
