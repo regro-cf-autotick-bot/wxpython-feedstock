@@ -27,14 +27,14 @@ requirements:
     - cross-python_{{ target_platform }}  # [build_platform != target_platform]
     - cython                              # [build_platform != target_platform]
     - freetype                            # [build_platform != target_platform and linux]
+    - sip >=6.10, !=6.17.4, <7            # [build_platform != target_platform]
     - cmake
-    - doxygen
+    - doxygen 1.9.1
     - gnuconfig                           # [unix]
     - graphviz
     - make                                # [unix]
     - ninja
     - pkgconf                             # [not win]
-    - sip >=6.10, !=6.17.4, <7            # [build_platform != target_platform]
     - {{ compiler('c') }}
     - {{ compiler('cxx') }}
     - {{ stdlib("c") }}
