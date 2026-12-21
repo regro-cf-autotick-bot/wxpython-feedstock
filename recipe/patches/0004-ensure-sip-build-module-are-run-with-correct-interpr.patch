@@ -1,0 +1,38 @@
+From 636d05a32e5831414ada3594b99066158320149d Mon Sep 17 00:00:00 2001
+From: Paul McCarthy <pauldmccarthy@gmail.com>
+Date: Mon, 21 Dec 2026 16:25:18 +1030
+Subject: [PATCH 4/4] ensure sip-build/module are run with correct interpreter
+
+---
+ build_wxpy.py | 8 ++++++--
+ 1 file changed, 6 insertions(+), 2 deletions(-)
+
+diff --git a/build_wxpy.py b/build_wxpy.py
+index e13f3a22..5fbbcc99 100755
+--- a/build_wxpy.py
++++ b/build_wxpy.py
+@@ -1510,7 +1510,9 @@ def _buildSipModule(cfg, options, src_name):
+     )
+     Path(tmpdir, 'pyproject.toml').write_text(pyproject_toml)
+ 
+-    cmd = 'sip-build --no-compile'
++    sipbuild = shutil.which('sip-build')
++    interp   = f'{os.path.dirname(sipbuild)}/python'
++    cmd      = f'{interp} {sipbuild} --no-compile'
+     runcmd(cmd, cwd=tmpdir)
+ 
+     # Write out a sip build file (no longer done by sip itself)
+@@ -1603,7 +1605,9 @@ def cmd_sip(options, args):
+     # Generate sip module code
+     deleteIfExists(cfg.SIPINC)
+     with tempfile.TemporaryDirectory() as tmpdir:
+-        cmd = 'sip-module --sdist --abi-version {} --target-dir {} wx.siplib'.format(cfg.SIP_ABI, tmpdir)
++        sipmodule = shutil.which('sip-module')
++        interp    = f'{os.path.dirname(sipmodule)}/python'
++        cmd       = f'{interp} {sipmodule} --sdist --abi-version {cfg.SIP_ABI} --target-dir {tmpdir} wx.siplib'
+         runcmd(cmd)
+         tf_name = min(glob.glob(tmpdir + '/*.tar*'))
+         tf_dir = os.path.splitext(os.path.splitext(tf_name)[0])[0]
+-- 
+2.54.0
+

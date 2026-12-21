@@ -1,7 +1,7 @@
 From 6e750ad4ecbab857d68b3a7d7167786b6557f5ff Mon Sep 17 00:00:00 2001
 From: Paul McCarthy <pauldmccarthy@gmail.com>
 Date: Wed, 16 Dec 2026 08:43:20 +1030
-Subject: [PATCH 2/3] enable use of no_magic and use_syswx on windows
+Subject: [PATCH 2/4] enable use of no_magic and use_syswx on windows
 
 ---
  build_wxpy.py | 6 +-----
@@ -25,5 +25,5 @@ index 6ac777e6..e13f3a22 100755
          options.no_magic = True
  
 -- 
-2.43.0
+2.54.0
 

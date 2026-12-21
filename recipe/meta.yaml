@@ -11,6 +11,7 @@ source:
     - patches/0001-allow-cross-compilation.patch
     - patches/0002-enable-use-of-no_magic-and-use_syswx-on-windows.patch
     - patches/0003-macos-no-builtin-3rdparty.patch
+    - patches/0004-ensure-sip-build-module-are-run-with-correct-interpr.patch
 
 
 build:
