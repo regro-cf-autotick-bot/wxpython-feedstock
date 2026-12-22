@@ -1,7 +1,7 @@
-From c1637b20ac8627188cfb9beb8d9fc8fa3f301be7 Mon Sep 17 00:00:00 2001
+From 778271967fce1d2c6a011ce2292cdd570b3aea75 Mon Sep 17 00:00:00 2001
 From: Paul McCarthy <pauldmccarthy@gmail.com>
 Date: Tue, 22 Dec 2026 09:37:54 +1030
-Subject: [PATCH 6/6] fix-building-with-doxygen-newer-than-1.9.1
+Subject: [PATCH 5/6] fix-building-with-doxygen-newer-than-1.9.1
 
 ---
  etgtools/extractors.py    | 4 ++++

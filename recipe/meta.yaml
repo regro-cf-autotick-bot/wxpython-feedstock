@@ -11,9 +11,9 @@ source:
     - patches/0001-allow-cross-compilation.patch
     - patches/0002-enable-use-of-no_magic-and-use_syswx-on-windows.patch
     - patches/0003-macos-no-builtin-3rdparty.patch
-    - patches/0004-ensure-sip-build-module-are-run-with-correct-interpr.patch
-    - patches/0005-remove-problematic-wslpath-calls.patch
-    - patches/0006-fix-building-with-doxygen-newer-than-1.9.1.patch
+    - patches/0004-remove-problematic-wslpath-calls.patch
+    - patches/0005-fix-building-with-doxygen-newer-than-1.9.1.patch
+    - patches/0006-make-sure-correct-interpreter-is-used-to-run-sip.patch
 
 
 build:
