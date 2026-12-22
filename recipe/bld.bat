@@ -8,7 +8,7 @@ setlocal EnableDelayedExpansion
 ::
 ::  - the getVisCVersion() function in buildtools/config.py
 ::  - the getMSWSettings() function in build.py
-xcopy /y /e /s  %PREFIX%\Library\lib\vc_x64_dll ext\wxWidgets\lib\vc140_x64_dll\
+xcopy /y /e /s  %PREFIX%\Library\lib\vc_x64_dll ext\wxWidgets\lib\vc143_x64_dll\
 if errorlevel 1 exit 1
 
 set "DOXYGEN=%BUILD_PREFIX%\Library\bin\doxygen.exe"
